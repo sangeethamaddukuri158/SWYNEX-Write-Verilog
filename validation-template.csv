@@ -1,1 +1,4 @@
-
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (reset=0, enable=1, input_a=1, input_b=1)",1,Not run,PENDING,Testbench check is in tb_digital_controller.v; run with Icarus Verilog.
+T02,Missing input (input_b=Z; other inputs enable output path),X,Not run,PENDING,Testbench check is in tb_digital_controller.v; run with Icarus Verilog.
+T03,Constraint violation (reset=X; other inputs=1),X,Not run,PENDING,Testbench check is in tb_digital_controller.v; run with Icarus Verilog.
