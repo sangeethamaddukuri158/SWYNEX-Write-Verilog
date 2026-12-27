@@ -1,16 +1,16 @@
 Task 02: Write Verilog
 
-Project Overview
+Project Overview:
 
 This project focuses on designing and implementing a simple digital controller using Verilog HDL as part of the SWYNEX Technologies VLSI Design Internship.
 
 The objective is to develop synthesizable digital logic, create a testbench, and validate the design using the supplied practice dataset.
 
-Objective
+Objective:
 
 Implement a digital logic module based on the given input conditions and verify its output through simulation.
 
-Logic Specification
+Logic Specification:
 
 The output is HIGH only when:
 - Reset = 0
@@ -23,7 +23,7 @@ Boolean Expression:
 assign output_y = (~reset) & enable & input_a & input_b;
 
 
-Inputs and Output
+Inputs and Output:
 
 Signal	Description
 
@@ -33,7 +33,7 @@ input_a	First logic input
 input_b	Second logic input
 output_y	Generated output
 
-Project Structure
+Project Structure:
 
 SWYNEX-Write-Verilog/
 │
@@ -45,19 +45,19 @@ SWYNEX-Write-Verilog/
 └── README.md
 
 
-Tools Used
+Tools Used:
 
 - Verilog HDL
 - Icarus Verilog (simulation)
 - Visual Studio Code
 - GitHub
   
-Implementation
+Implementation:
 
 The digital controller is implemented using a continuous assignment statement and basic Boolean logic operators
 
 
-Verification and Validation
+Verification and Validation:
 
 Three test scenarios are included in the testbench, following the supplied validation template:
 
