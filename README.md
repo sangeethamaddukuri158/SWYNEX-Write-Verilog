@@ -1,3 +1,6 @@
+# SWYNEX Technologies – VLSI Design Internship
+
+## Task 02: Write Verilog
 
 Task 02: Write Verilog
 
